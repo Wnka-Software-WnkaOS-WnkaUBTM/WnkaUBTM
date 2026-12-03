@@ -1,0 +1,13 @@
+[package]
+name = "wnka_ubtm"
+version = "0.0.5"
+edition = "2021"
+
+[dependencies]
+uefi = "0.28"
+goblin = { version = "0.9", default-features = false, features = ["elf64", "elf32", "endian_fd", "alloc"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+panic = "abort"
