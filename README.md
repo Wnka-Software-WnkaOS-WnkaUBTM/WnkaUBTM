@@ -546,4 +546,4 @@ It is not intended to provide operating system functionality itself.
 
 ## License
 
-GPL-3.0
+MIT
